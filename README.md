@@ -24,7 +24,7 @@
 - **项目亮点**：72,000 粒子 3D 圣诞树 · 5 幕惊喜流程 · 7 款小游戏 · 7 种魔法玩法 · 12 个隐藏彩蛋
 - **在线体验**：[yunyiyi713.github.io/christmas-tree-gift](https://yunyiyi713.github.io/christmas-tree-gift/)
 
-> 打开先看到 WordFlow 背单词页面，2.5 秒内连点两下右上角「连续打卡 14 天」即可解锁。
+> 打开先看到 WordFlow 背单词页面，把 12 个单词全部标记为「已掌握」后，轻点特别词条「Merry Christmas」即可解锁；手机、平板、电脑均已适配。
 
 ---
 
