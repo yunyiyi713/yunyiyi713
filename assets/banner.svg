@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none" role="img" aria-label="万毅轩 GitHub 主页横幅">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#070B1A"/>
+      <stop offset="0.55" stop-color="#11122C"/>
+      <stop offset="1" stop-color="#22133D"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1080 120) rotate(120) scale(260 220)">
+      <stop stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 300) rotate(-35) scale(360 220)">
+      <stop stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="72" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9A8D4"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tree" x1="965" y1="45" x2="1120" y2="285" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDE68A"/>
+      <stop offset="0.5" stop-color="#F9A8D4"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="320" rx="28" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="27.5" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <rect width="1280" height="320" rx="28" fill="url(#glowA)"/>
+  <rect width="1280" height="320" rx="28" fill="url(#glowB)"/>
+
+  <!-- 星点 -->
+  <g fill="#FFFFFF">
+    <circle cx="612" cy="54" r="1.5" opacity="0.55"/>
+    <circle cx="704" cy="112" r="1.2" opacity="0.4"/>
+    <circle cx="764" cy="42" r="1.8" opacity="0.6"/>
+    <circle cx="648" cy="230" r="1.4" opacity="0.45"/>
+    <circle cx="812" cy="268" r="1.2" opacity="0.5"/>
+    <circle cx="1180" cy="52" r="1.6" opacity="0.5"/>
+    <circle cx="1232" cy="246" r="1.4" opacity="0.45"/>
+    <circle cx="882" cy="70" r="1.2" opacity="0.35"/>
+    <circle cx="558" cy="150" r="1.2" opacity="0.35"/>
+  </g>
+
+  <!-- 左侧文字 -->
+  <text x="72" y="86" fill="#93C5FD" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600" letter-spacing="3.2">SOFTWARE ENGINEERING · OPEN SOURCE</text>
+  <text x="72" y="160" fill="#FFFFFF" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="58" font-weight="700" letter-spacing="1">万毅轩</text>
+  <text x="72" y="198" fill="#C4B5FD" font-family="Consolas, 'SFMono-Regular', monospace" font-size="18">@R6666666666666666666</text>
+  <rect x="72" y="216" width="420" height="2" rx="1" fill="url(#line)"/>
+  <text x="72" y="258" fill="#DDE4FF" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="23" font-weight="400">把基础打牢，也做点好玩的东西。</text>
+
+  <!-- 右侧粒子星球 / 创意 coding 意象 -->
+  <g opacity="0.95">
+    <circle cx="1050" cy="160" r="108" stroke="#A78BFA" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="4 8"/>
+    <circle cx="1050" cy="160" r="76" stroke="#F9A8D4" stroke-opacity="0.18" stroke-width="1"/>
+    <path d="M1050 52L1114 116L1088 116L1146 184L1108 184L1168 256H932L992 184L954 184L1012 116L986 116L1050 52Z" stroke="url(#tree)" stroke-width="2.2" stroke-linejoin="round" fill="none" opacity="0.9"/>
+    <g fill="#FDE68A">
+      <circle cx="1050" cy="52" r="5"/>
+      <circle cx="1012" cy="116" r="3.8"/>
+      <circle cx="1090" cy="120" r="3.2"/>
+      <circle cx="976" cy="182" r="3.6"/>
+      <circle cx="1052" cy="168" r="4.2" fill="#F9A8D4"/>
+      <circle cx="1118" cy="186" r="3.4"/>
+      <circle cx="948" cy="250" r="3.8"/>
+      <circle cx="1016" cy="236" r="3"/>
+      <circle cx="1088" cy="238" r="3.8" fill="#F9A8D4"/>
+      <circle cx="1150" cy="254" r="3.2"/>
+    </g>
+    <g fill="#C4B5FD">
+      <circle cx="920" cy="104" r="2.2"/>
+      <circle cx="1188" cy="142" r="2"/>
+      <circle cx="1172" cy="92" r="1.8" fill="#67E8F9"/>
+      <circle cx="906" cy="210" r="1.8" fill="#67E8F9"/>
+    </g>
+  </g>
+</svg>
