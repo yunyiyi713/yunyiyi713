@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="万毅轩的 GitHub 主页横幅" width="100%" />
+  <img src="assets/banner.svg" alt="隐徳来希的 GitHub 主页横幅" width="100%" />
 </div>
 
-# 你好，我是万毅轩 👋
+# 你好，我是隐徳来希 👋
 
 软件工程在读，目前主要在打 **C / C++ 与计算机基础**，课余喜欢折腾 **网页前端和 3D 交互**。  
 相信先把一个项目认真做好，比铺开十个半成品更有用。
