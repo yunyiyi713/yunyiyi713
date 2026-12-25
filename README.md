@@ -10,6 +10,7 @@
 
 | 项目 | 核心创新与工程亮点 | 技术栈 | 体验 / 源码 |
 | :--- | :--- | :--- | :--- |
+| **[ClassPilot](https://github.com/yunyiyi713/class-pilot)** | 学委点名、课表协同与智能学习工作台（Local-First、零依赖）；创新点：**时间感知课表驱动 + 可解释加权公平抽点 + 原生 `CompressionStream` 零后端分享协议 + 考勤到艾宾浩斯双闭环**；支持 `.ics/.csv/.json`/文本导入与单手点名 | `ES Modules` · `CompressionStream` · `LocalStorage` · `Node.js` | [在线体验](https://yunyiyi713.github.io/class-pilot/) · [源码](https://github.com/yunyiyi713/class-pilot) |
 | **[DevToolbox](https://github.com/yunyiyi713/dev-toolbox)** | 零运行时依赖开发者工作台；创新点：**纯函数管道工作流（Pipeline）** + **智能输入类型嗅探**（自动识别 JSON / 时间戳 / URL / Base64 内嵌 JSON）；插件化注册表、`node:test` 单测与 GitHub Actions CI/CD | `ES Modules` · `HTML5` · `CSS3` · `Node.js` | [在线体验](https://yunyiyi713.github.io/dev-toolbox/) · [源码](https://github.com/yunyiyi713/dev-toolbox) |
 | **[Christmas Tree Gift](https://github.com/yunyiyi713/christmas-tree-gift)** | 伪装背单词解锁的 3D 交互圣诞树；创新点：**双层叙事状态机 + 72,000 粒子 WebGL 渲染 + 单文件零构建交付**；内置 DPR 封顶、后台休眠、时间步长钳制与 Web Audio 实时音频合成 | `Three.js` · `WebGL` · `Canvas 2D` · `Web Audio` | [在线体验](https://yunyiyi713.github.io/christmas-tree-gift/) · [源码](https://github.com/yunyiyi713/christmas-tree-gift) |
 
